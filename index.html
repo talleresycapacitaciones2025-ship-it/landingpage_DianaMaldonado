@@ -254,6 +254,112 @@
             font-size: 1.15rem;
         }
 
+        /* ===== Herramientas ===== */
+        .tools-showcase {
+            background-color: var(--white);
+        }
+
+        .tools-showcase-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: #555;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .tools-showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .tool-showcase-card {
+            background: var(--white);
+            border: 2px solid #e0e0e0;
+            border-radius: 16px;
+            padding: 32px 28px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--dark-gray);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        .tool-showcase-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary-purple);
+            box-shadow: 0 12px 32px rgba(138, 43, 226, 0.18);
+        }
+
+        .tool-showcase-icon {
+            font-size: 3.5rem;
+            margin-bottom: 16px;
+            line-height: 1;
+        }
+
+        .tool-showcase-card h3 {
+            font-size: 1.35rem;
+            color: var(--primary-blue);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .tool-showcase-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .tool-showcase-card code {
+            background: var(--light-gray);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: var(--primary-purple);
+            font-size: 0.9em;
+        }
+
+        .tool-showcase-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 22px;
+        }
+
+        .tool-showcase-tag {
+            background: var(--light-gray);
+            color: var(--primary-purple);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .tool-showcase-cta {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
+            color: var(--white);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .tool-showcase-card:hover .tool-showcase-cta {
+            transform: scale(1.05);
+            box-shadow: 0 6px 18px rgba(138, 43, 226, 0.35);
+        }
+
         /* Testimonios */
         .testimonials {
             background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
@@ -552,6 +658,7 @@
                 <ul class="nav-links">
                     <li><a href="#about">Sobre mí</a></li>
                     <li><a href="#services">Servicios</a></li>
+                    <li><a href="#tools">Herramientas</a></li>
                     <li><a href="#testimonials">Impacto</a></li>
                     <li><a href="#recognitions">Reconocimientos</a></li>
                     <li><a href="#contact">Contacto</a></li>
@@ -647,6 +754,52 @@
                         <p>Para sectores público y privado. Proyectos remotos nacionales e internacionales. Certificación ISO 27001:2022 (Auditoría y acompañamiento).</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Herramientas ===== -->
+    <section id="tools" class="tools-showcase">
+        <div class="container">
+            <h2 class="section-title">🛠️ Herramientas Gratuitas</h2>
+            <p class="tools-showcase-intro">
+                Dos herramientas de ciberseguridad que construí y liberé para uso público.
+                Ambas corren <strong>100% en tu navegador</strong>, sin enviar datos a ningún servidor.
+            </p>
+            <div class="tools-showcase-grid">
+
+                <a href="https://talleresycapacitaciones2025-ship-it.github.io/phish-analyzer/" target="_blank" rel="noopener" class="tool-showcase-card">
+                    <div class="tool-showcase-icon">🎣</div>
+                    <h3>PhishLab</h3>
+                    <p>
+                        Analizador forense de correos <code>.eml</code>. Detecta phishing,
+                        revisa SPF/DKIM/DMARC, analiza URLs sospechosas y calcula hashes
+                        SHA-256 de los adjuntos. Sin instalar nada.
+                    </p>
+                    <div class="tool-showcase-tags">
+                        <span class="tool-showcase-tag">Anti-phishing</span>
+                        <span class="tool-showcase-tag">Forense</span>
+                        <span class="tool-showcase-tag">100% local</span>
+                    </div>
+                    <span class="tool-showcase-cta">Abrir herramienta →</span>
+                </a>
+
+                <a href="https://talleresycapacitaciones2025-ship-it.github.io/OSINT-HUB/" target="_blank" rel="noopener" class="tool-showcase-card">
+                    <div class="tool-showcase-icon">🕵️</div>
+                    <h3>OSINT HUB · Matrix Nexus</h3>
+                    <p>
+                        Directorio curado de <strong>63 herramientas OSINT</strong> para investigación
+                        y verificación digital. Incluye temas personalizables (Matrix, Claro, Ámbar)
+                        y verificación de disponibilidad en tu navegador.
+                    </p>
+                    <div class="tool-showcase-tags">
+                        <span class="tool-showcase-tag">OSINT</span>
+                        <span class="tool-showcase-tag">63 tools</span>
+                        <span class="tool-showcase-tag">3 temas</span>
+                    </div>
+                    <span class="tool-showcase-cta">Abrir herramienta →</span>
+                </a>
+
             </div>
         </div>
     </section>
